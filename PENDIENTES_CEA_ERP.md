@@ -5,11 +5,11 @@
    - Hoy: N° de operación + monto + misma fecha (ya instalado el 01/12); ADUA acepta hasta S/ 1.00 por redondeo.
    - Revisar: quitar la tolerancia de ADUA? revisar también la búsqueda por movimientos de banco y pagos registrados.
 
-2. **Módulo Estados Financieros**:
+2. **Módulo Estados Financieros** — HECHO 13/12/2026 (rama claude/revision-eeff): pestañas Inventarios y Cuentas por cobrar:
    - **Cuentas por cobrar** (detalle / cuadre con la cuenta 12).
    - **Inventarios** (cuadre con la cuenta 20), **por código** de producto.
 
-3. **Alerta de costeo de importaciones**: avisar para costear la importación (DUA, flete, seguro, etc.)
+3. **Módulo NUEVO aparte (Víctor): costeo de importaciones** con prorrateo de gastos, Esperando/Llegó y alerta: avisar para costear la importación (DUA, flete, seguro, etc.)
    **antes de que la mercadería llegue al almacén**.
 
 Contexto de la revisión de EEFF (12/12/2026): la partida doble cuadra todos los meses en FIKA y FLUMISA,
