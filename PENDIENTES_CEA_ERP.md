@@ -32,3 +32,16 @@ Script: `backend/scripts/auditoria_estados_financieros.py`.
 - Activos fijos: la factura del activo pasa a Compras con la cuenta 33... elegida del plan; activos antiguos sin factura.
 - Limpieza: scripts/limpiar_pruebas.py --importaciones --activos AF001,AF-002 (vista previa, luego --aplicar --usuario).
 - Pendiente: asiento automatico de costo de ventas (691101 / 201101) que pidio Victor.
+
+## REGLA BASE: el sistema debe cuadrar con el Excel del contador (Fika - EEFF - 2026)
+Leido el 13/12/2026. Todo lo que se haga en el ERP debe seguir esta logica y cuadrar con ese archivo:
+- Libro diario por grupos (Ventas, Compras, Bancos BCP PEN/USD, INT PEN, RHE, Planilla, Activo Fijo, Percepcion); cada asiento cuadra, cada mes cuadra.
+- Ventas: D 121201 / H 401101 (IGV) / H 701101. Compras: D 60/63/65 segun gasto / D 401101 / H 421201.
+- Compras de mercaderia: D 601101; al cierre D 201101 / H 611101 (variacion de existencias). La 611101 SI existe en el plan del contador.
+- Costo de ventas: D 691111 / H 201101 (cuenta 691111, no 691101). Hoy el contador lo pone estimado (4,000,000) en el mes 13; el ERP deberia darlo real por venta.
+- Activo fijo: vehiculo Chevrolet 334311 S/ 74,690.19 desde 16/08/2022, depreciacion 1,244.84/mes D 681422 / H 391331. ES REAL: no borrar AF001.
+- Percepciones: D 401131 / H 421201. IR anual: D 881111 / H 401712. Pagos a cuenta 401712; ITAN 167201.
+- Planilla: 621101/621201/621401/621501/621601/622103/622104/627101 contra 411101/403101/407105/401731.
+- Bancos: 104101 BCP MN, 104102 BCP ME, 104107 Interbank MN, 103101/103103 en transito, ITF/comisiones 639101/673114.
+- Estados: ESF y ER por anexos (A bancos, B CxC, C diversas, D inventario, E percepciones, G activo fijo, AA renta, BB tributos, CC remuneraciones, DD CxP).
+- Errores vistos en el Excel: dif 0.26 ESF vs ER; #REF!/#VALUE! en ESF y CxC; DJ 136,356.08 vs ADJ 136,794.83; BB negativo -35,923.74; CxC ERP 338,110 vs 121201 542,029; hojas con titulo FLUMISA.
