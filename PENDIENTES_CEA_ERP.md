@@ -26,3 +26,9 @@ Script: `backend/scripts/auditoria_estados_financieros.py`.
 - **Asiento automático de costo de ventas** al vender: D 691101 / H 201101 510.49.
 - Inventario restante (Paño 2 + Paño 3) = 40,839.51 = saldo de 201101: "siempre coincide con la cuenta 201101".
 - Hoy el kardex ya valoriza (costo promedio en los movimientos), pero NO se genera el asiento de costo de ventas ni existe el costeo con prorrateo de gastos.
+
+## 15/12/2026 - Importaciones y Activos fijos -> Compras (rama claude/importaciones, f98813e)
+- Importaciones: las facturas (exterior y gastos) se escriben ahi; al Registrar pasan a Compras -> CxP -> Libro diario (costo a 201101), con documento. Sin 611101.
+- Activos fijos: la factura del activo pasa a Compras con la cuenta 33... elegida del plan; activos antiguos sin factura.
+- Limpieza: scripts/limpiar_pruebas.py --importaciones --activos AF001,AF-002 (vista previa, luego --aplicar --usuario).
+- Pendiente: asiento automatico de costo de ventas (691101 / 201101) que pidio Victor.
