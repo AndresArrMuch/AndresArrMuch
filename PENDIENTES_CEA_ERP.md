@@ -45,3 +45,11 @@ Leido el 13/12/2026. Todo lo que se haga en el ERP debe seguir esta logica y cua
 - Bancos: 104101 BCP MN, 104102 BCP ME, 104107 Interbank MN, 103101/103103 en transito, ITF/comisiones 639101/673114.
 - Estados: ESF y ER por anexos (A bancos, B CxC, C diversas, D inventario, E percepciones, G activo fijo, AA renta, BB tributos, CC remuneraciones, DD CxP).
 - Errores vistos en el Excel: dif 0.26 ESF vs ER; #REF!/#VALUE! en ESF y CxC; DJ 136,356.08 vs ADJ 136,794.83; BB negativo -35,923.74; CxC ERP 338,110 vs 121201 542,029; hojas con titulo FLUMISA.
+
+## 16/12/2026 - instalado en produccion
+- Flete en la misma factura: linea "+ Flete / servicio", monto con IGV incluido, no afecta inventario, va a la 704101 (renombrar la cuenta en el plan).
+- Ventas: Cotizaciones, Guias y Facturacion muestran ultimos 7 dias y paginas de 50 (barra arriba).
+- Ventas: pestana "Mis clientes" / "Clientes por vendedor" con Excel (pedido de Francisco).
+- Pendiente: anular F060-000001 de FIKA con scripts/anular_no_enviados.py --aplicar (no llego a SUNAT).
+- Pendiente: reloj de huellas ZKTeco LX14 (solo USB): esperar archivos de Liz para importar marcaciones a Planilla.
+- Pendiente: Depreciar -> asiento D 681422 / H 391331 (confirmar).
