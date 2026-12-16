@@ -50,6 +50,7 @@ Leido el 13/12/2026. Todo lo que se haga en el ERP debe seguir esta logica y cua
 - Flete en la misma factura: linea "+ Flete / servicio", monto con IGV incluido, no afecta inventario, va a la 704101 (renombrar la cuenta en el plan).
 - Ventas: Cotizaciones, Guias y Facturacion muestran ultimos 7 dias y paginas de 50 (barra arriba).
 - Ventas: pestana "Mis clientes" / "Clientes por vendedor" con Excel (pedido de Francisco).
-- Pendiente: anular F060-000001 de FIKA con scripts/anular_no_enviados.py --aplicar (no llego a SUNAT).
-- Pendiente: reloj de huellas ZKTeco LX14 (solo USB): esperar archivos de Liz para importar marcaciones a Planilla.
-- Pendiente: Depreciar -> asiento D 681422 / H 391331 (confirmar).
+- Hecho: F060-000001 de FIKA anulada (no llego a SUNAT).
+- Descartado por ahora: reloj de huellas ZKTeco LX14.
+- Por ahora no: asiento de depreciacion D 681422 / H 391331.
+- Esperando a Victor: nuevo nombre de la cuenta 704101 (servicios: alquiler y flete).
