@@ -54,3 +54,15 @@ Leido el 13/12/2026. Todo lo que se haga en el ERP debe seguir esta logica y cua
 - Descartado por ahora: reloj de huellas ZKTeco LX14.
 - Por ahora no: asiento de depreciacion D 681422 / H 391331.
 - Esperando a Victor: nuevo nombre de la cuenta 704101 (servicios: alquiler y flete).
+
+## 28/12/2026 - Pedidos de Victor (importaciones, costo de ventas y cuadre de CxC/CxP)
+- HECHO (rama claude/importacion-llega-antes, instalado 28/12): Jesus recibe la importacion antes de costear (entra con el precio
+  de la factura como costo provisional, "Llego - por costear"); Natalia costea despues y el kardex pasa al costo real.
+  Excel "Costo de producto y asociados": P1 100x2, P2 200x4, P3 300x6 = 2,800 + gastos 600 -> costos 2.43 / 4.86 / 7.29.
+- PENDIENTE (esperando a Victor): asiento de costo de ventas D 691101 / H 201101 en cada venta. Preguntas hechas:
+  ventas antes de costear (ajuste), 201101 o 201111, CxP 421201, un asiento por venta o resumen mensual,
+  metodo de costo (promedio ponderado o ultimo costo; hoy la venta usa el ultimo costo), fecha de inicio.
+  Programarlo apagado por defecto y con fecha de inicio.
+- PENDIENTE: en FIKA y FLUMISA el DETALLE de cuentas por cobrar y por pagar debe coincidir con la cuenta contable
+  (121201/121202 y 42...). Reportes en Estados Financieros (CxC y CxP con diferencia). Revisar cuanto da hoy y
+  encontrar los comprobantes que causan la diferencia.
