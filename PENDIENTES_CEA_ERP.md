@@ -73,8 +73,6 @@ almacen"; costo unitario a 2 decimales (Victor) con ajuste de redondeo a fin de 
 (scripts/ajuste_redondeo_importaciones.py --empresa <ruc> --periodo AAAA-MM, vista previa y --aplicar); limpieza de pruebas.
 Pendiente Victor: cuenta del ajuste (611101?); costo de ventas (promedio/ultimo, por venta/mensual, venta antes de costear,
 NC, nov-dic hacia atras, inventario inicial, productos con costo 0); precio de venta / margen; "BC boton" en estados financieros.
-Pendiente Liz: FC10-000004 (DANPER F010-000117, US$ 140.18: ¿se anulo la venta?); boletas de prueba B030-000115..119
-(¿conteo en Capon despues del 05/10?); letra 04/12 S/ 2,320.36 op 00800588 sin registrar.
 Ya hecho 28/12: A (5 asientos sep-oct FIKA). Falta aplicar B: BC20-000001 (segura).
 
 ## 29/12/2026 (noche) — Estados financieros y compras
