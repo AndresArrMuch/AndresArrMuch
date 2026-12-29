@@ -76,3 +76,12 @@ NC, nov-dic hacia atras, inventario inicial, productos con costo 0); precio de v
 Pendiente Liz: FC10-000004 (DANPER F010-000117, US$ 140.18: ¿se anulo la venta?); boletas de prueba B030-000115..119
 (¿conteo en Capon despues del 05/10?); letra 04/12 S/ 2,320.36 op 00800588 sin registrar.
 Ya hecho 28/12: A (5 asientos sep-oct FIKA). Falta aplicar B: BC20-000001 (segura).
+
+## 29/12/2026 (noche) — Estados financieros y compras
+Instalado: BC (Balance de comprobacion) por cuenta y mes, todas las cuentas usadas; Saldos iniciales (periodo 0) por año;
+compras con IGV 18% o 10.5% (crear y editar). Rama claude/bc-desde-mes (BC solo desde el 14/08/2026, inicio del sistema):
+lista para instalar.
+Pendiente: Mily corrige F003-14822 TOCAS a 10.5% (base 292.13, IGV 30.67, total 322.80).
+Pendiente Victor: cuenta para cuadrar el periodo 0 de 2027 (591101?); cargar periodo 0 2027 (CxC 275,992.68 del detalle);
+121201 en el BC -173,568.97 vs CxC 275,992.68 = falta asiento de apertura de CxC 2026; confirmar que el BC empiece en agosto.
+Sin confirmar: borrado de productos/proveedores PRUEBA; aplicar BC20-000001.
