@@ -66,3 +66,13 @@ Leido el 13/12/2026. Todo lo que se haga en el ERP debe seguir esta logica y cua
 - PENDIENTE: en FIKA y FLUMISA el DETALLE de cuentas por cobrar y por pagar debe coincidir con la cuenta contable
   (121201/121202 y 42...). Reportes en Estados Financieros (CxC y CxP con diferencia). Revisar cuanto da hoy y
   encontrar los comprobantes que causan la diferencia.
+
+## 29/12/2026 — Importaciones (instalado) y pendientes
+Instalado: llega antes de costear; Jesus (almacen) crea la importacion con productos y PDF; "Guardar y dar ingreso al
+almacen"; costo unitario a 2 decimales (Victor) con ajuste de redondeo a fin de mes
+(scripts/ajuste_redondeo_importaciones.py --empresa <ruc> --periodo AAAA-MM, vista previa y --aplicar); limpieza de pruebas.
+Pendiente Victor: cuenta del ajuste (611101?); costo de ventas (promedio/ultimo, por venta/mensual, venta antes de costear,
+NC, nov-dic hacia atras, inventario inicial, productos con costo 0); precio de venta / margen; "BC boton" en estados financieros.
+Pendiente Liz: FC10-000004 (DANPER F010-000117, US$ 140.18: ¿se anulo la venta?); boletas de prueba B030-000115..119
+(¿conteo en Capon despues del 05/10?); letra 04/12 S/ 2,320.36 op 00800588 sin registrar.
+Ya hecho 28/12: A (5 asientos sep-oct FIKA). Falta aplicar B: BC20-000001 (segura).
