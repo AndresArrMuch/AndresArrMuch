@@ -83,3 +83,10 @@ Pendiente: Mily corrige F003-14822 TOCAS a 10.5% (base 292.13, IGV 30.67, total 
 Pendiente Victor: cuenta para cuadrar el periodo 0 de 2027 (591101?); cargar periodo 0 2027 (CxC 275,992.68 del detalle);
 121201 en el BC -173,568.97 vs CxC 275,992.68 = falta asiento de apertura de CxC 2026; confirmar que el BC empiece en agosto.
 Sin confirmar: borrado de productos/proveedores PRUEBA; aplicar BC20-000001.
+
+## 29/12/2026 — Toma de inventario microfibra (Jesus, ALMFIKA)
+APLICADO 40x40 (15 codigos, scripts/corregir_stock_almacen.py, motivo "Toma de inventario 29/12 (Jesus)"); antes se recibio
+TRF-00104 (400 peluche rojo NMIC...300CR Malvinas -> central, estaba en transito). Liso amarillo = NMIC25C01768PM4040225CY.
+Pendiente: cuadros de 30x30, 45x72 (transformacion a trapeadores en Huachipa: cantidades y codigos), 50x80, 80x120, trapeadores;
+cuadro del 11/12; tiendas Capon/Malvinas sin contar; asiento contable del ajuste (cuenta, con Victor); revisar cotizaciones
+que descontaron stock (sales_quotation) y transferencias en transito.
